@@ -5,7 +5,7 @@
  
 - 🌱 I’m currently learning to master **React & Node.js**     
 
-- 🖥 Senior Digital Lending Product Manager at **[SeaBank Indonesia]**
+- 🖥 Senior Digital Lending Product Manager at **SeaBank Indonesia**
 
 - 📫 How to reach me: **maulidrezki13@gmail.com** or [here](https://www.linkedin.com/in/maulidrezki)
 
