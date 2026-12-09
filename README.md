@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maulidrezki"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect with Maulid Rezki on LinkedIn" height="28" /></a>
+  <a href="https://maulidrezki.com"><img src="https://img.shields.io/badge/Portfolio-maulidrezki.com-1F2937?style=flat-square" alt="Maulid Rezki's portfolio at maulidrezki.com" height="28" /></a>
 </p>
 
 Senior Product Manager with **8+ years of international experience** across product management, technology, growth
@@ -20,6 +21,8 @@ so I can take a product from ideation and strategy through design, development, 
   days during the Le Wagon AI Product Builder programme.
 - 📍 Based in **Sydney, Australia**. Open to **Product Manager opportunities across Australia**.
 - 🇦🇺 Full and unrestricted Australian working rights, with no sponsorship required.
+- 🌐 Portfolio and case studies at [maulidrezki.com](https://maulidrezki.com):
+  [Memo](https://maulidrezki.com/work/memo) and [Personal Portfolio](https://maulidrezki.com/work/personal-portfolio).
 
 ## 🚀 Featured product: Memo App
 
@@ -37,7 +40,7 @@ complete outfits from their own wardrobe, based on tomorrow's weather, the occas
 - **AI-assisted engineering:** built with Claude Code and ChatGPT under my product and design direction, using
   Next.js, TypeScript and Supabase, with garment recognition running on the user's device.
 - **Continued development beyond the programme:** further production releases, privacy and licensing review, and a
-  public portfolio case study in preparation.
+  [published case study](https://maulidrezki.com/work/memo).
 
 <!-- Link to the public memo-app repository will be added after publication is approved. -->
 
